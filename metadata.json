@@ -1,0 +1,6 @@
+{
+  "name": "카피핏 — AI 라이팅 코치 & 캠퍼스 마켓",
+  "description": "3초 훅 코칭, AI 상세 교정, 실시간 캠퍼스 마켓, 카피 배틀 라운지, 성과 리포트를 하나로 담은 모바일 카피라이팅 워크스페이스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
